@@ -728,13 +728,13 @@ julia> elevation[ceil(Int, 60 * (lon + 180)), ceil(Int, 60 * (90 - lat))]
 ```
 
 The data file is provided as a lazy Julia artifact. It is downloaded the first
-time this function is called - roughly 470 MB of download and of disk space
+time this function is called - roughly 466 MB of download and of disk space
 once unpacked, since the GeoTIFF file is compressed internally - and cached in
 the Julia depot afterwards. Reading the whole grid requires 933 MB of memory.
 The returned path points into the read-only artifact store; copy the file
 elsewhere if you need to modify it. Next to the data file, the artifact
 directory contains the license of the data (`LICENSE.md`) and a `README.md`
-repeating the information given below.
+with the information given here.
 
 # Origin
 
